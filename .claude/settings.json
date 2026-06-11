@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run pytest:*)",
+      "Bash(uv sync:*)",
+      "Bash(uv run python -m eval.harness:*)",
+      "Bash(make test:*)",
+      "Bash(make eval:*)",
+      "Bash(docker compose ps:*)",
+      "Bash(curl -s localhost:16686/api/services:*)"
+    ]
+  }
+}

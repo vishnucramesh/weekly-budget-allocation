@@ -1,0 +1,31 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	analyze(analyze)
+	resolve(resolve)
+	assemble(assemble)
+	human_review(human_review)
+	allocate(allocate)
+	concentration(concentration)
+	build_alternative(build_alternative)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> analyze;
+	allocate --> concentration;
+	analyze -.-> assemble;
+	analyze -.-> resolve;
+	assemble -.-> allocate;
+	assemble -.-> human_review;
+	build_alternative --> finalize;
+	concentration -.-> build_alternative;
+	concentration -.-> finalize;
+	human_review --> allocate;
+	resolve --> assemble;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,30 @@
+==============================================================================
+EVAL HARNESS REPORT
+==============================================================================
+
+[PASS] case_1_min_viable_spend
+  budget: $85000 / $85000 (OK)
+  allocation_accuracy=100%  action_agreement=100%  risk_flag_recall=100%
+    - google_search_retargeting  spend  85000/85000 [ok  ] action  scale/scale [ok  ] flags []/[][ok]
+    - tiktok_display_prospecting spend      0/0     [ok  ] action  pause/pause [ok  ] flags ['below_min_spend']/['below_min_spend'][ok]
+
+[PASS] case_2_opportunity_cost_and_saturation
+  budget: $85000 / $85000 (OK)
+  allocation_accuracy=100%  action_agreement=100%  risk_flag_recall=100%
+    - meta_retargeting_core      spend  38250/40000 [ok  ] action reduce/reduce[ok  ] flags ['volatility']/['volatility'][ok]
+    - google_prospecting_broad   spend  46750/45000 [ok  ] action  scale/scale [ok  ] flags ['platform_concentration']/[][ok]
+
+[PASS] case_3_platform_concentration
+  budget: $85000 / $85000 (OK)
+  allocation_accuracy=100%  action_agreement=100%  risk_flag_recall=100%
+    - meta_1                     spend  23375/23375 [ok  ] action reduce/reduce[ok  ] flags ['platform_concentration']/['platform_concentration'][ok]
+    - meta_2                     spend  23375/23375 [ok  ] action reduce/reduce[ok  ] flags ['platform_concentration']/['platform_concentration'][ok]
+    - google_1                   spend  38250/38250 [ok  ] action  scale/scale [ok  ] flags []/[][ok]
+
+------------------------------------------------------------------------------
+SUMMARY: 3/3 cases fully passed
+  mean allocation_accuracy = 100%
+  mean action_agreement    = 100%
+  mean risk_flag_recall    = 100%
+  budget hard-constraint   = 3/3 OK
+==============================================================================

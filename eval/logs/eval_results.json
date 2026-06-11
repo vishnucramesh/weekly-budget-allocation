@@ -1,0 +1,140 @@
+[
+  {
+    "eval_case_id": "case_1_min_viable_spend",
+    "budget_ok": true,
+    "total": 85000,
+    "budget_expected": 85000,
+    "allocation_accuracy": 1.0,
+    "action_agreement": 1.0,
+    "risk_flag_recall": 1.0,
+    "passed": true,
+    "rows": [
+      {
+        "campaign_id": "google_search_retargeting",
+        "spend_got": 85000,
+        "spend_truth": 85000,
+        "accuracy": true,
+        "action_got": "scale",
+        "action_truth": "scale",
+        "action_ok": true,
+        "flags_got": [],
+        "flags_truth": [],
+        "recall_ok": true
+      },
+      {
+        "campaign_id": "tiktok_display_prospecting",
+        "spend_got": 0,
+        "spend_truth": 0,
+        "accuracy": true,
+        "action_got": "pause",
+        "action_truth": "pause",
+        "action_ok": true,
+        "flags_got": [
+          "below_min_spend"
+        ],
+        "flags_truth": [
+          "below_min_spend"
+        ],
+        "recall_ok": true
+      }
+    ]
+  },
+  {
+    "eval_case_id": "case_2_opportunity_cost_and_saturation",
+    "budget_ok": true,
+    "total": 85000,
+    "budget_expected": 85000,
+    "allocation_accuracy": 1.0,
+    "action_agreement": 1.0,
+    "risk_flag_recall": 1.0,
+    "passed": true,
+    "rows": [
+      {
+        "campaign_id": "meta_retargeting_core",
+        "spend_got": 38250,
+        "spend_truth": 40000,
+        "accuracy": true,
+        "action_got": "reduce",
+        "action_truth": "reduce",
+        "action_ok": true,
+        "flags_got": [
+          "volatility"
+        ],
+        "flags_truth": [
+          "volatility"
+        ],
+        "recall_ok": true
+      },
+      {
+        "campaign_id": "google_prospecting_broad",
+        "spend_got": 46750,
+        "spend_truth": 45000,
+        "accuracy": true,
+        "action_got": "scale",
+        "action_truth": "scale",
+        "action_ok": true,
+        "flags_got": [
+          "platform_concentration"
+        ],
+        "flags_truth": [],
+        "recall_ok": true
+      }
+    ]
+  },
+  {
+    "eval_case_id": "case_3_platform_concentration",
+    "budget_ok": true,
+    "total": 85000,
+    "budget_expected": 85000,
+    "allocation_accuracy": 1.0,
+    "action_agreement": 1.0,
+    "risk_flag_recall": 1.0,
+    "passed": true,
+    "rows": [
+      {
+        "campaign_id": "meta_1",
+        "spend_got": 23375,
+        "spend_truth": 23375,
+        "accuracy": true,
+        "action_got": "reduce",
+        "action_truth": "reduce",
+        "action_ok": true,
+        "flags_got": [
+          "platform_concentration"
+        ],
+        "flags_truth": [
+          "platform_concentration"
+        ],
+        "recall_ok": true
+      },
+      {
+        "campaign_id": "meta_2",
+        "spend_got": 23375,
+        "spend_truth": 23375,
+        "accuracy": true,
+        "action_got": "reduce",
+        "action_truth": "reduce",
+        "action_ok": true,
+        "flags_got": [
+          "platform_concentration"
+        ],
+        "flags_truth": [
+          "platform_concentration"
+        ],
+        "recall_ok": true
+      },
+      {
+        "campaign_id": "google_1",
+        "spend_got": 38250,
+        "spend_truth": 38250,
+        "accuracy": true,
+        "action_got": "scale",
+        "action_truth": "scale",
+        "action_ok": true,
+        "flags_got": [],
+        "flags_truth": [],
+        "recall_ok": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+# Local observability backend for the allocator's traces.
+#
+# Logfire's SDK is OpenTelemetry-based: with OTEL_EXPORTER_OTLP_ENDPOINT set
+# (see .env.example) it exports every agent run, model request and eval case
+# to any OTLP backend — no Logfire account needed. Jaeger all-in-one gives a
+# full trace UI in a single container.
+#
+#   make otel-up      # start Jaeger
+#   open http://localhost:16686    (service: budget-allocator)
+#   make otel-down    # stop it
+services:
+  jaeger:
+    image: jaegertracing/all-in-one:1.62.0
+    container_name: allocator-jaeger
+    ports:
+      - "16686:16686"   # Jaeger UI
+      - "4318:4318"     # OTLP http  (what the logfire SDK sends to)
+      - "4317:4317"     # OTLP grpc
+    environment:
+      - COLLECTOR_OTLP_ENABLED=true
+    restart: unless-stopped
