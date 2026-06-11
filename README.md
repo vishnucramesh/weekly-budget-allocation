@@ -5,6 +5,8 @@ brief, reasons through a weekly reallocation of a fixed **$85,000** budget acros
 12 campaigns on 3 platforms, and emits a structured, justified allocation plan —
 **while being explicit about the contradictions in the brief it cannot resolve.**
 
+![Demo](docs/demo.gif)
+
 
 ## How it works
 
